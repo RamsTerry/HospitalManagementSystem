@@ -2,5 +2,5 @@
     mvn spring-boot:run
     
 **Frontend** (http://localhost:5173)
-    npm install
+    npm install and
     npm run dev
