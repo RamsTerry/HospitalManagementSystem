@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: hospital-management-system
+  datasource:
+    url: jdbc:h2:file:./data/hms;AUTO_SERVER=TRUE
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8080
+
+hms:
+  jwt:
+    # Base64-encoded key, at least 32 bytes decoded. Set JWT_SECRET in production.
+    secret: ${JWT_SECRET:e7/AIoAoYWO3kqv1S3HiR2m5ztjhT3hDFpsnDQWt47VZ27metXHg9N5s5atswsT0}
+    expiration-ms: 28800000
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173}

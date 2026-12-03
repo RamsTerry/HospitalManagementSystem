@@ -1,0 +1,9 @@
+# Run with: --spring.profiles.active=postgres
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/hms}
+    username: ${DB_USER:hms}
+    password: ${DB_PASSWORD:hms}
+  jpa:
+    hibernate:
+      ddl-auto: update
